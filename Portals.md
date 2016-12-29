@@ -8,3 +8,6 @@ By default portals can be created on every block (including weird blocks like pl
 # Smooth Teleportation
 When smooth teleportation is disabled, entities are not rotated properly after beeing teleported. They will always look away from the portal.
 At the cost of a few more commands per tick you can enable smooth teleportation to perfectly preserve your rotation after going through a portal.
+
+# Remote Interface
+Portals can also be created and deleted via the [[Remote Interface]].
