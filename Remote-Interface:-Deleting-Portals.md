@@ -1,12 +1,12 @@
 There are two ways to delete portals via the Remote Interface.
 
-#Delete all Portals
+# Delete all Portals
 To delete all portals at once you can start the process `ACV_remote_deleteAllPortals` by using this command:
 ```groovy
 /execute @e[name=ACV_remote_deleteAllPortals] ~ ~ ~ setblock ~ ~ ~ redstone_block
 ```
 
-#Delete some Portals
+# Delete some Portals
 If you want to specify wich portals to delete you can use the process `ACV_remote_deletePortals`.
 You need to summon an entity with the name `ACV_remote_deletePortals_PARAM` for each color you want to delete and tag the entity with one of:
 * ACV_Blue
